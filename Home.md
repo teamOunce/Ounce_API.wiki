@@ -15,3 +15,22 @@
 |GET|/main|[메인화면](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%EB%A9%94%EC%9D%B8)|
 |GET|/main/getList|[프로필 전환](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%84%ED%99%98)|
 |POST|/main/addProfile|[프로필 등록](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)|
+
+### ✍️리뷰✍️
+|Method | Route | Info|
+|-------|-------|-----|
+|GET|-|리뷰 상세 보기|
+|POST|-|리뷰 등록|
+|GET|-|리뷰 수정|
+|GET|-|리뷰 삭제|
+|GET|-|리뷰 정렬|
+|GET|-|건식 습식 필터|
+|GET|-|제조사 필터|
+|GET|-|태그 필터|
+
+### 🥡제품🥡
+|Method | Route | Info|
+|-------|-------|-----|
+|GET|-|제품 검색|
+|POST|-|제품 등록|
+
