@@ -1,5 +1,8 @@
 <br>
 
+- request body에 ""로 되어있어도 모두 string type이 아닙니다.
+  - 부가설명으로 data type을 해당 블락 아래에 설명을 달아놓겠습니다.
+
 ### 📱소셜로그인📱
 |Method | Route | Info|
 |-------|-------|-----|
