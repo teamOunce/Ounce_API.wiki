@@ -43,4 +43,5 @@
 |-------|-------|-----|
 |GET|/tagList|[태그 리스트](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%ED%83%9C%EA%B7%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
 |DELETE|/deleteTag|[태그 삭제](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%ED%83%9C%EA%B7%B8-%EC%82%AD%EC%A0%9C)|
+|POST|/addTag|[태그 추가](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%ED%83%9C%EA%B7%B8-%EC%B6%94%EA%B0%80)
 
