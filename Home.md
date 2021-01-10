@@ -10,7 +10,7 @@
 |POST|/login/apple|[애플 로그인-서버통신 완료]()|
 |POST|/login/refresh|[애플 로그인 리프레쉬-서버통신 완료]()|
 |POST|/login/google|[구글 로그인 검증](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
-|POST|/login/kakao|[카카오 로그인 검증]()|
+|POST|/login/kakao|[카카오 로그인 검증](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |POST|/addInfo|[유저 추가정보 입력](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%EC%9C%A0%EC%A0%80-%EC%B6%94%EA%B0%80%EC%A0%95%EB%B3%B4-%EC%9E%85%EB%A0%A5)|
 
 ### 🐈메인🐈
