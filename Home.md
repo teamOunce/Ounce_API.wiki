@@ -24,7 +24,7 @@
 |Method | Route | Info|
 |-------|-------|-----|
 |GET|/reviewList|[리뷰 리스트](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
-|GET|-|리뷰 상세 보기|
+|GET|/review|[리뷰 상세 보기](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-상세)|
 |POST|/review|[리뷰 등록](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-등록)|
 |GET|-|리뷰 수정|
 |GET|-|리뷰 삭제|
