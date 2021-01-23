@@ -26,8 +26,8 @@
 |GET|/reviewList|[리뷰 리스트](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
 |GET|/review|[리뷰 상세 보기](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-상세)|
 |POST|/review|[리뷰 등록](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-등록)|
-|GET|-|리뷰 수정|
-|GET|-|리뷰 삭제|
+|PUT|-|[리뷰 수정](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-수정)|
+|DELETE|-|[리뷰 삭제](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-삭제)|
 |GET|-|리뷰 정렬|
 |GET|-|건식 습식 필터|
 |GET|-|제조사 필터|
@@ -36,7 +36,7 @@
 ### 🥡제품🥡
 |Method | Route | Info|
 |-------|-------|-----|
-|GET|-|제품 검색|
+|[GET]|-|[제품 검색](https://github.com/teamOunce/Ounce_API/wiki/✔-제품-검색)|
 |POST|-|제품 등록|
 
 ### 📝태그📝
