@@ -36,7 +36,7 @@
 ### 🥡제품🥡
 |Method | Route | Info|
 |-------|-------|-----|
-|[GET]|/products|[제품 검색](https://github.com/teamOunce/Ounce_API/wiki/✔-제품-검색)|
+|GET|/products|[제품 검색](https://github.com/teamOunce/Ounce_API/wiki/✔-제품-검색)|
 |POST|-|제품 등록|
 
 ### 📝태그📝
