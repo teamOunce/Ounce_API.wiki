@@ -19,7 +19,7 @@
 |GET|/main|[메인화면](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%EB%A9%94%EC%9D%B8)|
 |GET|/main/getList|[프로필 전환](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%84%ED%99%98)|
 |POST|/main/addProfile|[고양이 프로필 등록](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)|
-|DELETE|/main/addProfile|[고양이 프로필 삭제](https://github.com/teamOunce/Ounce_API/wiki/✔-고양이-삭제)|
+|DELETE|/main/profile|[고양이 프로필 삭제](https://github.com/teamOunce/Ounce_API/wiki/✔-고양이-삭제)|
 
 ### ✍️리뷰✍️
 |Method | Route | Info|
