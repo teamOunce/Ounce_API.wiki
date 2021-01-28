@@ -7,8 +7,8 @@
 ### 📱소셜로그인📱
 |Method | Route | Info|
 |-------|-------|-----|
-|POST|/login/apple|[애플 로그인-서버통신 완료]()|
-|POST|/login/refresh|[애플 로그인 리프레쉬-서버통신 완료]()|
+|POST|/login/apple|[애플 로그인-서버통신 (아요 완료)]()|
+|POST|/login/refresh|[애플 로그인 리프레쉬-서버통신 (아요 완료)]()|
 |POST|/login/google|[구글 로그인 검증 (아요 완료)](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |POST|/login/kakao|[카카오 로그인 검증 (아요 완료)](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |POST|/addInfo|[유저 추가정보와 첫 고양이 프로필 등록 (아요 완료)](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94-%EC%9C%A0%EC%A0%80-%EC%B6%94%EA%B0%80%EC%A0%95%EB%B3%B4%EC%99%80-%EC%B2%AB-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)|
