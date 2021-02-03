@@ -25,12 +25,11 @@
 ### ✍️리뷰✍️
 |Method | Route | Info|
 |-------|-------|-----|
-|GET|/reviewList|[리뷰 리스트](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
+|GET|/reviewList(?type=)(?manu=)(?tag=)|[리뷰리스트 + 필터링](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8---%ED%95%84%ED%84%B0%EB%A7%81)|
 |GET|/review|[리뷰 상세 보기](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-상세)|
 |POST|/review|[리뷰 등록](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-등록)|
 |PUT|/review|[리뷰 수정](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-수정)|
 |DELETE|/review|[리뷰 삭제](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-삭제)|
-|GET|/reviewList(?type=)(?manu=)(?tag=)|리뷰 필터링|
 
 ### 🥡제품🥡
 |Method | Route | Info|
