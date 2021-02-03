@@ -26,6 +26,7 @@
 |Method | Route | Info|
 |-------|-------|-----|
 |GET|/reviewList(?type=)(?manu=)(?tag=)|[리뷰리스트 + 필터링](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8---%ED%95%84%ED%84%B0%EB%A7%81)|
+|GET|/myReviewInfo|[필터링 정보(바텀시트용)](https://github.com/teamOunce/Ounce_API/wiki/%E2%9C%94%ED%95%84%ED%84%B0%EB%A7%81-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0-(%EB%B0%94%ED%85%80%EC%8B%9C%ED%8A%B8%EC%9A%A9))
 |GET|/review|[리뷰 상세 보기](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-상세)|
 |POST|/review|[리뷰 등록](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-등록)|
 |PUT|/review|[리뷰 수정](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-수정)|
