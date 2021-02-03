@@ -30,10 +30,7 @@
 |POST|/review|[리뷰 등록](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-등록)|
 |PUT|/review|[리뷰 수정](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-수정)|
 |DELETE|/review|[리뷰 삭제](https://github.com/teamOunce/Ounce_API/wiki/✔-리뷰-삭제)|
-|GET|-|리뷰 정렬|
-|GET|-|건식 습식 필터|
-|GET|-|제조사 필터|
-|GET|-|태그 필터|
+|GET|/reviewList(?type=)(?manu=)(?tag=)|리뷰 필터링|
 
 ### 🥡제품🥡
 |Method | Route | Info|
